@@ -6,7 +6,7 @@ Official [Scoop](https://scoop.sh/) bucket for open-source MIT Windows developer
 
 ```powershell
 scoop bucket add northstarprime https://github.com/andrewwhitecog-tech/scoop-northstarprime
-scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts nsp-privacy-scrub nsp-media-check
+scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts nsp-privacy-scrub nsp-media-check nsp-safe-archive nsp-gpu-guard
 ```
 
 ## Included MIT Tools (Python 3.10+ stdlib-only, Zero Bloat)
@@ -18,6 +18,8 @@ scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts nsp-privacy-scrub nsp-med
 | **`nsp-dir-fts`** | `dir-fts`, `nsp-dir-fts` | `1.1.0` | Fast read-only SQLite FTS5 multi-drive project & directory cataloger with safe query quoting & credential scrubbing. |
 | **`nsp-privacy-scrub`** | `privacy-scrub`, `nsp-privacy-scrub` | `1.0.0` | Offline lossless JPEG/PNG/WebP photo GPS & EXIF metadata scrubber, PII/secret/home-path auditor, and non-destructive clean-copy exporter. |
 | **`nsp-media-check`** | `media-check`, `nsp-media-check` | `1.0.0` | Free offline EBU R128 loudness & true-peak meter, A/V sync & decode checker, 5-keyframe contact sheet builder, and WCAG/BBC SRT/VTT caption auditor. |
+| **`nsp-safe-archive`** | `safe-archive`, `nsp-safe-archive` | `1.0.0` | SHA-256 read-back verified, symlink-safe, zero-overwrite lossless folder & photo archiver with bundled standalone `undo_restore.py`. |
+| **`nsp-gpu-guard`** | `gpu-guard`, `nsp-gpu-guard` | `1.0.0` | Zero-dependency local multi-GPU & CPU workstation lease governor with atomic locks, dead-PID auto-reaping, TTL expiry, and display-GPU thermal/VRAM guard. |
 
 ## More Free & Offline Creator Software
 
