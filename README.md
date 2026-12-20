@@ -6,7 +6,7 @@ Official [Scoop](https://scoop.sh/) bucket for open-source MIT Windows developer
 
 ```powershell
 scoop bucket add northstarprime https://github.com/andrewwhitecog-tech/scoop-northstarprime
-scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts nsp-privacy-scrub nsp-media-check nsp-safe-archive nsp-gpu-guard
+scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts nsp-privacy-scrub nsp-media-check nsp-safe-archive nsp-gpu-guard nsp-doc-check nsp-bill-guard
 ```
 
 ## Included MIT Tools (Python 3.10+ stdlib-only, Zero Bloat)
@@ -20,6 +20,8 @@ scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts nsp-privacy-scrub nsp-med
 | **`nsp-media-check`** | `media-check`, `nsp-media-check` | `1.0.0` | Free offline EBU R128 loudness & true-peak meter, A/V sync & decode checker, 5-keyframe contact sheet builder, and WCAG/BBC SRT/VTT caption auditor. |
 | **`nsp-safe-archive`** | `safe-archive`, `nsp-safe-archive` | `1.0.0` | SHA-256 read-back verified, symlink-safe, zero-overwrite lossless folder & photo archiver with bundled standalone `undo_restore.py`. |
 | **`nsp-gpu-guard`** | `gpu-guard`, `nsp-gpu-guard` | `1.0.0` | Zero-dependency local multi-GPU & CPU workstation lease governor with atomic locks, dead-PID auto-reaping, TTL expiry, and display-GPU thermal/VRAM guard. |
+| **`nsp-doc-check`** | `doc-check`, `nsp-doc-check` | `1.0.0` | Offline plain-language readability (Flesch-Kincaid), WCAG HTML accessibility, and broken internal link auditor for docs, guides, and static websites. |
+| **`nsp-bill-guard`** | `bill-guard`, `nsp-bill-guard` | `1.0.0` | Zero-bank-login offline subscription, free-trial, recurring bill & prepaid credit expiry radar with RFC 5545 `.ics` calendar alarms and offline HTML dashboard. |
 
 ## More Free & Offline Creator Software
 
