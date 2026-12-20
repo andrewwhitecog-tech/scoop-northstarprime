@@ -6,7 +6,7 @@ Official [Scoop](https://scoop.sh/) bucket for open-source MIT Windows developer
 
 ```powershell
 scoop bucket add northstarprime https://github.com/andrewwhitecog-tech/scoop-northstarprime
-scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts
+scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts nsp-privacy-scrub nsp-media-check
 ```
 
 ## Included MIT Tools (Python 3.10+ stdlib-only, Zero Bloat)
@@ -16,6 +16,8 @@ scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts
 | **`nsp-quietrun`** | `quietrun`, `nsp-quietrun` | `1.1.0` | Zero-window-flash Windows subprocess & Python runner (`CREATE_NO_WINDOW`, `BelowNormal` priority, UTF-8 I/O, JSON receipts). |
 | **`nsp-drop-sorter`** | `drop-sorter`, `nsp-drop-sorter` | `1.1.1` | SHA-256 verified, symlink-safe, zero-overwrite, 1-command undoable folder & desktop drop-zone sorter. |
 | **`nsp-dir-fts`** | `dir-fts`, `nsp-dir-fts` | `1.1.0` | Fast read-only SQLite FTS5 multi-drive project & directory cataloger with safe query quoting & credential scrubbing. |
+| **`nsp-privacy-scrub`** | `privacy-scrub`, `nsp-privacy-scrub` | `1.0.0` | Offline lossless JPEG/PNG/WebP photo GPS & EXIF metadata scrubber, PII/secret/home-path auditor, and non-destructive clean-copy exporter. |
+| **`nsp-media-check`** | `media-check`, `nsp-media-check` | `1.0.0` | Free offline EBU R128 loudness & true-peak meter, A/V sync & decode checker, 5-keyframe contact sheet builder, and WCAG/BBC SRT/VTT caption auditor. |
 
 ## More Free & Offline Creator Software
 
