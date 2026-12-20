@@ -6,7 +6,7 @@ Official [Scoop](https://scoop.sh/) bucket for open-source MIT Windows developer
 
 ```powershell
 scoop bucket add northstarprime https://github.com/andrewwhitecog-tech/scoop-northstarprime
-scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts nsp-privacy-scrub nsp-media-check nsp-safe-archive nsp-gpu-guard nsp-doc-check nsp-bill-guard
+scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts nsp-privacy-scrub nsp-media-check nsp-safe-archive nsp-gpu-guard nsp-doc-check nsp-bill-guard nsp-emergency-binder nsp-table-clean
 ```
 
 ## Included MIT Tools (Python 3.10+ stdlib-only, Zero Bloat)
@@ -22,6 +22,8 @@ scoop install nsp-quietrun nsp-drop-sorter nsp-dir-fts nsp-privacy-scrub nsp-med
 | **`nsp-gpu-guard`** | `gpu-guard`, `nsp-gpu-guard` | `1.0.0` | Zero-dependency local multi-GPU & CPU workstation lease governor with atomic locks, dead-PID auto-reaping, TTL expiry, and display-GPU thermal/VRAM guard. |
 | **`nsp-doc-check`** | `doc-check`, `nsp-doc-check` | `1.0.0` | Offline plain-language readability (Flesch-Kincaid), WCAG HTML accessibility, and broken internal link auditor for docs, guides, and static websites. |
 | **`nsp-bill-guard`** | `bill-guard`, `nsp-bill-guard` | `1.0.0` | Zero-bank-login offline subscription, free-trial, recurring bill & prepaid credit expiry radar with RFC 5545 `.ics` calendar alarms and offline HTML dashboard. |
+| **`nsp-emergency-binder`** | `emergency-binder`, `nsp-emergency-binder` | `1.0.0` | 100% offline printable household & caregiver emergency binder builder generating print-ready fridge sheets & cut-out wallet ICE cards. |
+| **`nsp-table-clean`** | `table-clean`, `nsp-table-clean` | `1.0.0` | 100% offline messy CSV/TSV cleaner fixing BOMs, encodings, delimiters, ragged rows, and duplicates with clean CSV/JSON and WCAG HTML table exports. |
 
 ## More Free & Offline Creator Software
 
